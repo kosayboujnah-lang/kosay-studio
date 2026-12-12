@@ -2,8 +2,8 @@
   "name": "kosay-studio",
   "version": "1.0.0",
   "private": true,
-  "description": "KOSAY STUDIO — the studio's official website (games, apps, digital projects).",
-  "author": "KOSAY STUDIO",
+  "description": "Kosay Studio — the studio's official website (games, apps, digital projects).",
+  "author": "Kosay Studio",
   "type": "module",
   "scripts": {
     "dev": "node scripts/serve.mjs",

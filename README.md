@@ -1,4 +1,4 @@
-# KOSAY STUDIO — الموقع الرسمي
+# Kosay Studio — الموقع الرسمي
 
 **Games · Apps · Digital Experiences** — ألعاب · تطبيقات · تجارب رقمية
 
@@ -47,7 +47,19 @@ npm test        # يثبّت البيانات والنصوص والروابط
 
 المشاريع اللي حالتها `dev` ولّا `soon` تطلع زادة في قسم **قريبًا**.
 
-3. زيد خبر في `data/updates.json` (اختياري).
+حقول إضافية (اختيارية) تخلّي صفحة اللعبة كاملة:
+
+| الحقل | شنوّة |
+|---|---|
+| `genre` | نوع اللعبة `{ar, en}` |
+| `play` | جملة قصيرة «كيفاش تتلعب؟» تطلع في البطاقة `{ar, en}` |
+| `howto` | خطوات اللعب، قائمة بنفس العدد في اللغتين `{ar: [...], en: [...]}` |
+| `features` | شنوّة فيها، قائمة `{ar: [...], en: [...]}` |
+| `shots` | صور من داخل اللعبة (عمودية 390×844، ‎.webp) للمعاينة الحيّة والمعرض |
+| `released` | تاريخ الإصدار YYYY-MM-DD (يطلع في «آخر الإصدارات») |
+| `developer` | بالأساس Kosay Studio |
+
+3. زيد خبر في `data/updates.json` (اختياري)، وإذا المشروع مرحلة جديدة في المسيرة زيدو في `data/journey.json` (`state`: done · now · locked).
 4. `npm test` ← commit ← push. Vercel ينشر وحدو.
 
 ## الهوية البصرية
@@ -83,4 +95,4 @@ scripts/          خادم محلّي + الاختبارات (ما يتنشرو�
 ما فما حتى مفتاح API ولا معلومة خاصة في المستودع، و `npm test` يثبّت هذا.
 
 ---
-Designed & Developed by **Kosay · KOSAY STUDIO**
+Built with Passion. Made in Tunisia. — **Kosay Studio**

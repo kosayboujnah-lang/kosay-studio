@@ -3,93 +3,180 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>KOSAY STUDIO — ألعاب، تطبيقات وتجارب رقمية</title>
-  <meta name="description" content="الاستوديو الرسمي لـ Kosay: ألعاب وتطبيقات ومواقع بروح تونسية، مصنوعة بحبّ.">
-  <meta name="theme-color" content="#0F0F12">
+  <title>Kosay Studio — ألعاب من تونس للعالم</title>
+  <meta name="description" content="Kosay Studio: استوديو ألعاب تونسي مستقل. ألعاب وتطبيقات بروح تونسية، مصنوعة بشغف في تونس.">
+  <meta name="theme-color" content="#0B0E16">
+  <meta name="color-scheme" content="dark">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="KOSAY STUDIO">
-  <meta property="og:description" content="Games · Apps · Digital Experiences — ألعاب · تطبيقات · تجارب رقمية">
+  <meta property="og:site_name" content="Kosay Studio">
+  <meta property="og:title" content="Kosay Studio — Games from Tunisia to the world">
+  <meta property="og:description" content="Independent Tunisian game studio · استوديو ألعاب تونسي مستقل · Made in Tunisia">
   <meta property="og:url" content="https://kosay-studio.vercel.app/">
   <meta property="og:image" content="https://kosay-studio.vercel.app/assets/brand/og-1200x630.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Kosay Studio — Games from Tunisia to the world">
+  <meta property="og:locale" content="ar_TN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://kosay-studio.vercel.app/assets/brand/og-1200x630.png">
   <link rel="canonical" href="https://kosay-studio.vercel.app/">
-  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" hreflang="ar" href="https://kosay-studio.vercel.app/">
+  <link rel="alternate" hreflang="en" href="https://kosay-studio.vercel.app/?lang=en">
+  <link rel="alternate" hreflang="x-default" href="https://kosay-studio.vercel.app/">
   <link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/brand/icon-512.png">
   <link rel="manifest" href="/site.webmanifest">
-  <link rel="preload" href="/assets/fonts/alexandria-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/alexandria-arabic-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/alexandria-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/data/projects.json" as="fetch" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
+  <script>
+    // يتنفّذ قبل الرسم: حركة مخفّفة؟ شاشة التحميل؟ (بلا وميض)
+    (function () {
+      var d = document.documentElement, q = location.search, rm = matchMedia('(prefers-reduced-motion: reduce)').matches, seen = false;
+      try { seen = sessionStorage.getItem('ks:seen') === '1'; } catch (e) {}
+      d.classList.add('js');
+      if (!rm && q.indexOf('noloader') < 0) d.classList.add(seen ? 'loading-quick' : 'loading');
+    })();
+  </script>
   <script type="module" src="/js/app.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      { "@type": "Organization", "@id": "https://kosay-studio.vercel.app/#studio", "name": "Kosay Studio", "url": "https://kosay-studio.vercel.app/",
+        "logo": "https://kosay-studio.vercel.app/assets/brand/icon-512.png", "slogan": "Games from Tunisia to the world",
+        "foundingLocation": { "@type": "Country", "name": "Tunisia" }, "sameAs": ["https://www.youtube.com/@KosayStudio"] },
+      { "@type": "WebSite", "name": "Kosay Studio", "url": "https://kosay-studio.vercel.app/", "inLanguage": ["ar", "en"], "publisher": { "@id": "https://kosay-studio.vercel.app/#studio" } },
+      { "@type": "VideoGame", "name": "Tfadlika", "alternateName": "تفدليكة", "url": "https://tfadlika.vercel.app/", "genre": "Family trivia",
+        "gamePlatform": ["Web browser", "Android", "iOS", "Desktop"], "applicationCategory": "Game", "inLanguage": "ar-TN",
+        "image": "https://kosay-studio.vercel.app/assets/projects/tfadlika/cover.png", "datePublished": "2026-12-12",
+        "author": { "@id": "https://kosay-studio.vercel.app/#studio" }, "publisher": { "@id": "https://kosay-studio.vercel.app/#studio" },
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "TND" } }
+    ]
+  }
+  </script>
 </head>
 <body>
-  <a class="skip" href="#main" data-i18n="nav.home">الرئيسية</a>
+  <a class="skip" href="#main" data-i18n="nav.skip">تعدّى للمحتوى</a>
+
+  <!-- شاشة التحميل: باب سيدي بوسعيد يتحلّ -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="door l"><div class="studs"></div></div>
+    <div class="door r"><div class="studs"></div></div>
+    <div class="loader-c">
+      <div class="loader-mark" data-logo-mark></div>
+      <p class="loader-t" data-i18n="loader.welcome">مرحبا بيك في عالم Kosay Studio</p>
+      <div class="loader-bar"><i></i></div>
+    </div>
+    <button class="loader-skip" type="button" data-i18n="loader.skip" tabindex="-1">تعدّى</button>
+  </div>
+
+  <div class="progress" id="progress" aria-hidden="true"></div>
 
   <header class="nav" id="nav">
     <div class="wrap nav-in">
-      <a class="brand" href="#home" aria-label="KOSAY STUDIO">
+      <a class="brand" href="#home" aria-label="Kosay Studio">
         <span class="brand-mark" data-logo-mark></span>
         <span class="brand-word">KOSAY <b>STUDIO</b></span>
       </a>
       <nav class="links" id="links" aria-label="main">
         <a href="#home" data-i18n="nav.home">الرئيسية</a>
-        <a href="#about" data-i18n="nav.about">من نحن</a>
         <a href="#games" data-i18n="nav.games">الألعاب</a>
-        <a href="#apps" data-i18n="nav.apps">التطبيقات</a>
         <a href="#projects" data-i18n="nav.projects">المشاريع</a>
+        <a href="#about" data-i18n="nav.about">الاستوديو</a>
+        <a href="#developer" data-i18n="nav.dev">المطوّر</a>
         <a href="#soon" data-i18n="nav.soon">قريبًا</a>
-        <a href="#updates" data-i18n="nav.updates">التحديثات</a>
+        <a href="#updates" data-i18n="nav.updates">الجديد</a>
       </nav>
       <div class="nav-tools">
+        <button class="icon-btn" id="achBtn" type="button" aria-expanded="false" aria-controls="achPanel"><span aria-hidden="true">🏆</span><b id="achCount">0</b><span class="sr" data-i18n="ach.open">الإنجازات</span></button>
+        <button class="icon-btn" id="soundBtn" type="button" aria-pressed="false"><span class="snd" aria-hidden="true"></span><span class="sr" id="soundLbl" data-i18n="sound.on">شغّل الأصوات</span></button>
         <button class="lang" id="lang" type="button" data-i18n="lang.switch">English</button>
         <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="links"><span></span><span></span><span class="sr" data-i18n="nav.menu">القائمة</span></button>
       </div>
     </div>
+    <div class="ach-panel" id="achPanel" hidden></div>
   </header>
 
   <main id="main">
     <!-- الرئيسية -->
     <section class="hero" id="home">
-      <div class="hero-bg" aria-hidden="true"><div class="grid"></div><div class="glow g1"></div><div class="glow g2"></div><div class="floaters" id="floaters"></div></div>
+      <div class="hero-bg" aria-hidden="true">
+        <div class="tiles" data-depth="12"></div>
+        <div class="spot"></div>
+        <div class="glow g1"></div><div class="glow g2"></div><div class="glow g3"></div>
+        <div class="floaters" id="floaters"></div>
+      </div>
       <div class="wrap hero-in">
-        <div class="hero-logo" id="heroLogo" role="img" aria-label="KOSAY STUDIO"></div>
-        <p class="kicker reveal" data-i18n="hero.kicker">استوديو ألعاب وتطبيقات مستقل</p>
-        <h1 class="hero-title reveal" data-i18n="hero.title">نصنعو ألعاب وتجارب رقمية <em>تفرّح</em></h1>
+        <p class="made reveal"><span class="flag" data-flag></span><span data-i18n="hero.made">صنع في تونس بكل فخر</span></p>
+        <div class="hero-logo" id="heroLogo" role="img" aria-label="Kosay Studio"></div>
+        <p class="kicker reveal" data-i18n="hero.kicker">مرحبا بيك في عالم Kosay Studio</p>
+        <h1 class="hero-title" id="heroTitle" data-i18n="hero.title">ألعاب من تونس <em>للعالم</em></h1>
         <p class="lead reveal" data-i18n="hero.lead"></p>
         <div class="cta reveal">
-          <a class="btn primary" href="#games" data-i18n="hero.cta.games">اكتشف الألعاب</a>
-          <a class="btn ghost" id="heroPlay" href="https://tfadlika.vercel.app" target="_blank" rel="noopener" data-i18n="hero.cta.play">العب تفدليكة</a>
+          <a class="btn primary magnetic" href="#games"><span data-i18n="hero.cta.games">اكتشف الألعاب</span><i aria-hidden="true">🎮</i></a>
+          <a class="btn ghost magnetic" href="#developer"><span data-i18n="hero.cta.dev">تعرّف على المطوّر</span><i aria-hidden="true">👋</i></a>
         </div>
         <dl class="stats reveal" id="stats"></dl>
-      </div>
-      <div class="wrap">
-        <figure class="banner-show reveal" id="bannerShow">
-          <img src="/assets/brand/kosay-studio-banner-1920x1080.webp" width="1920" height="1080" alt="KOSAY STUDIO banner" decoding="async">
-        </figure>
+        <a class="ready reveal" href="#featured"><span data-i18n="hero.ready">مستعد للمغامرة؟</span><i aria-hidden="true"></i></a>
       </div>
     </section>
+
+    <div class="zellige" aria-hidden="true"></div>
 
     <!-- اللعبة المميّزة -->
     <section class="wrap featured" id="featured" aria-live="polite"></section>
 
-    <!-- من نحن -->
+    <!-- كل الألعاب -->
+    <section class="section" id="games">
+      <div class="wrap">
+        <div class="head"><p class="kicker reveal" data-i18n="games.kicker"></p><h2 class="h2 split" data-i18n="games.title"></h2><p class="sub reveal" data-i18n="games.lead"></p></div>
+        <div class="cards" data-list="games"></div>
+      </div>
+    </section>
+
+    <!-- آخر الإصدارات -->
+    <section class="section" id="releases">
+      <div class="wrap">
+        <div class="head"><p class="kicker reveal" data-i18n="releases.kicker"></p><h2 class="h2 split" data-i18n="releases.title"></h2></div>
+        <div class="releases" id="releasesList"></div>
+      </div>
+    </section>
+
+    <!-- المشاريع: تطبيقات ومواقع -->
+    <section class="section" id="projects">
+      <div class="wrap">
+        <div class="head"><p class="kicker reveal" data-i18n="projects.kicker"></p><h2 class="h2 split" data-i18n="projects.title"></h2></div>
+        <h3 class="h3 reveal" id="apps" data-i18n="projects.apps">التطبيقات</h3>
+        <div class="cards" data-list="apps" data-empty="apps.empty"></div>
+        <h3 class="h3 reveal" data-i18n="projects.web">المواقع والمنصّات</h3>
+        <div class="cards" data-list="projects"></div>
+      </div>
+    </section>
+
+    <!-- الاستوديو -->
     <section class="section" id="about">
       <div class="wrap about">
         <div class="about-text">
-          <p class="kicker reveal" data-i18n="about.kicker">من نحن</p>
-          <h2 class="h2 reveal" data-i18n="about.title">استوديو صغير، أفكار كبيرة</h2>
+          <p class="kicker reveal" data-i18n="about.kicker">الاستوديو</p>
+          <h2 class="h2 split" data-i18n="about.title">استوديو صغير، أفكار كبيرة</h2>
           <p class="reveal" data-i18n="about.p1"></p>
           <p class="reveal" data-i18n="about.p2"></p>
           <a class="btn red yt reveal" href="https://www.youtube.com/@KosayStudio" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.6 15.1V8.9l5.8 3.1-5.8 3.1Z"/></svg><span data-i18n="about.yt">قناتنا على YouTube</span></a>
         </div>
         <ul class="values">
-          <li class="reveal"><span>🇹🇳</span><b data-i18n="about.v1.t"></b><p data-i18n="about.v1.d"></p></li>
-          <li class="reveal"><span>⚡</span><b data-i18n="about.v2.t"></b><p data-i18n="about.v2.d"></p></li>
-          <li class="reveal"><span>👨‍👩‍👧</span><b data-i18n="about.v3.t"></b><p data-i18n="about.v3.d"></p></li>
-          <li class="reveal"><span>🌱</span><b data-i18n="about.v4.t"></b><p data-i18n="about.v4.d"></p></li>
+          <li class="reveal"><span class="vi" data-flag></span><b data-i18n="about.v1.t"></b><p data-i18n="about.v1.d"></p></li>
+          <li class="reveal"><span class="vi">⚡</span><b data-i18n="about.v2.t"></b><p data-i18n="about.v2.d"></p></li>
+          <li class="reveal"><span class="vi">👨‍👩‍👧</span><b data-i18n="about.v3.t"></b><p data-i18n="about.v3.d"></p></li>
+          <li class="reveal"><span class="vi">🌱</span><b data-i18n="about.v4.t"></b><p data-i18n="about.v4.d"></p></li>
         </ul>
+      </div>
+      <div class="wrap">
+        <figure class="banner-show reveal" id="bannerShow">
+          <img src="/assets/brand/kosay-studio-banner-1920x1080.webp" width="1920" height="1080" alt="Kosay Studio" loading="lazy" decoding="async">
+        </figure>
       </div>
       <div class="wrap brandkit">
         <div class="bk-head reveal"><h3 data-i18n="brand.title">الهوية البصرية</h3><p data-i18n="brand.desc"></p></div>
@@ -97,47 +184,79 @@
       </div>
     </section>
 
-    <!-- الألعاب -->
-    <section class="section" id="games">
-      <div class="wrap"><p class="kicker reveal" data-i18n="games.kicker"></p><h2 class="h2 reveal" data-i18n="games.title"></h2><div class="cards" data-list="games"></div></div>
-    </section>
-
-    <!-- التطبيقات -->
-    <section class="section" id="apps">
-      <div class="wrap"><p class="kicker reveal" data-i18n="apps.kicker"></p><h2 class="h2 reveal" data-i18n="apps.title"></h2><div class="cards" data-list="apps" data-empty="apps.empty"></div></div>
-    </section>
-
-    <!-- المشاريع -->
-    <section class="section" id="projects">
-      <div class="wrap"><p class="kicker reveal" data-i18n="projects.kicker"></p><h2 class="h2 reveal" data-i18n="projects.title"></h2><div class="cards" data-list="projects"></div></div>
+    <!-- المطوّر -->
+    <section class="section" id="developer">
+      <div class="wrap">
+        <div class="head"><p class="kicker reveal" data-i18n="dev.kicker"></p><h2 class="h2 split" data-i18n="dev.title"></h2><p class="sub reveal" data-i18n="dev.lead"></p></div>
+        <div class="dev-grid">
+          <article class="dev-card reveal" id="devCard"></article>
+          <div class="dev-skills reveal">
+            <h3 class="h3" data-i18n="dev.skills"></h3>
+            <p class="hint" data-i18n="dev.skills.hint"></p>
+            <div class="skills" id="skills" role="list"></div>
+            <p class="skill-out" id="skillOut" aria-live="polite"></p>
+          </div>
+        </div>
+        <h3 class="h3 reveal" data-i18n="dev.journey"></h3>
+        <ol class="journey" id="journey"></ol>
+        <div class="ambition reveal"><b data-i18n="dev.ambition.t"></b><p data-i18n="dev.ambition"></p></div>
+      </div>
     </section>
 
     <!-- قريبًا -->
     <section class="section" id="soon">
-      <div class="wrap"><p class="kicker reveal" data-i18n="soon.kicker"></p><h2 class="h2 reveal" data-i18n="soon.title"></h2><div class="cards" data-list="soon"></div></div>
+      <div class="wrap">
+        <div class="head"><p class="kicker reveal" data-i18n="soon.kicker"></p><h2 class="h2 split" data-i18n="soon.title"></h2></div>
+        <div class="cards" data-list="soon"></div>
+      </div>
     </section>
 
-    <!-- التحديثات -->
+    <!-- الجديد -->
     <section class="section" id="updates">
-      <div class="wrap"><p class="kicker reveal" data-i18n="updates.kicker"></p><h2 class="h2 reveal" data-i18n="updates.title"></h2><ol class="timeline" id="timeline"></ol></div>
+      <div class="wrap">
+        <div class="head"><p class="kicker reveal" data-i18n="updates.kicker"></p><h2 class="h2 split" data-i18n="updates.title"></h2></div>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="wrap foot-in">
-      <a class="brand" href="#home" aria-label="KOSAY STUDIO"><span class="brand-mark" data-logo-mark></span><span class="brand-word">KOSAY <b>STUDIO</b></span></a>
-      <p data-i18n="footer.tag"></p>
-      <a class="social" href="https://www.youtube.com/@KosayStudio" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.6 15.1V8.9l5.8 3.1-5.8 3.1Z"/></svg> @KosayStudio</a>
-      <p class="muted"><span data-i18n="footer.made"></span> · © <span id="year">2026</span> KOSAY STUDIO</p>
+    <div class="zellige" aria-hidden="true"></div>
+    <div class="wrap foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="#home" aria-label="Kosay Studio"><span class="brand-mark" data-logo-mark></span><span class="brand-word">KOSAY <b>STUDIO</b></span></a>
+        <p class="foot-tag" data-i18n="footer.tag"></p>
+        <p class="made sm"><span class="flag" data-flag></span><span data-i18n="footer.made"></span></p>
+      </div>
+      <nav class="foot-col" aria-labelledby="fcExplore">
+        <b id="fcExplore" data-i18n="footer.explore"></b>
+        <a href="#games" data-i18n="nav.games"></a><a href="#projects" data-i18n="nav.projects"></a><a href="#about" data-i18n="nav.about"></a>
+        <a href="#developer" data-i18n="nav.dev"></a><a href="#soon" data-i18n="nav.soon"></a><a href="#updates" data-i18n="nav.updates"></a>
+      </nav>
+      <nav class="foot-col" aria-labelledby="fcGames"><b id="fcGames" data-i18n="footer.games"></b><div id="footGames"></div></nav>
+      <div class="foot-col"><b data-i18n="footer.follow"></b>
+        <a class="social" href="https://www.youtube.com/@KosayStudio" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.6 15.1V8.9l5.8 3.1-5.8 3.1Z"/></svg> @KosayStudio</a>
+      </div>
+    </div>
+    <div class="wrap foot-bottom">
+      <p class="muted">© <span id="year">2026</span> Kosay Studio</p>
+      <p class="hint egg-hint" data-i18n="footer.hint"></p>
       <a class="totop" href="#home" data-i18n="footer.top"></a>
     </div>
   </footer>
 
-  <dialog class="modal" id="modal" aria-labelledby="mTitle">
-    <form method="dialog"><button class="m-close" value="close" aria-label="close">✕</button></form>
-    <div class="m-body" id="mBody"></div>
+  <!-- صفحة اللعبة -->
+  <dialog class="gpage" id="gpage" aria-labelledby="gTitle">
+    <div class="g-bar">
+      <button class="btn ghost sm" type="button" data-close><span aria-hidden="true" class="arr">→</span> <span data-i18n="page.back">رجوع</span></button>
+      <button class="btn ghost sm" type="button" id="gShare" data-i18n="page.share">انسخ الرابط</button>
+    </div>
+    <div class="g-body" id="gBody"></div>
   </dialog>
 
-  <noscript><p style="padding:24px;text-align:center">فعّل JavaScript باش تشوف المشاريع · Enable JavaScript to see the projects.</p></noscript>
+  <div class="wipe" id="wipe" aria-hidden="true"></div>
+  <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+
+  <noscript><style>.reveal,.split{opacity:1!important;transform:none!important}.loader{display:none}</style><p style="padding:24px;text-align:center">فعّل JavaScript باش تشوف الألعاب · Enable JavaScript to see the games: <a href="https://tfadlika.vercel.app">Tfadlika</a></p></noscript>
 </body>
 </html>

@@ -1,0 +1,72 @@
+{
+  "_help": "مسيرة المطوّر كمراحل لعبة. state: done (تكمّلت) · now (نخدم عليها) · locked (سرّ). date اختياري (YYYY-MM-DD). project اختياري.",
+  "levels": [
+    {
+      "state": "done",
+      "date": "2026-12-12",
+      "project": "tfadlika",
+      "icon": "🎮",
+      "title": {
+        "ar": "أوّل لعبة: تفدليكة",
+        "en": "First game: Tfadlika"
+      },
+      "body": {
+        "ar": "لعبة ترفيه عائلي تونسية كاملة، تخدم على التليفون والكمبيوتر وبلا إنترنت.",
+        "en": "A complete Tunisian family game that runs on phone and desktop, even offline."
+      }
+    },
+    {
+      "state": "done",
+      "date": "2026-12-12",
+      "icon": "🎬",
+      "title": {
+        "ar": "فيديو الشرح وقناة YouTube",
+        "en": "Tutorial video & YouTube channel"
+      },
+      "body": {
+        "ar": "فيديو يشرح تفدليكة بصوت Kosay، وقناة رسمية للاستوديو.",
+        "en": "A walkthrough of Tfadlika narrated in Kosay's own voice, and an official studio channel."
+      }
+    },
+    {
+      "state": "done",
+      "date": "2026-12-12",
+      "project": "kosay-studio",
+      "icon": "🌐",
+      "title": {
+        "ar": "منصّة Kosay Studio",
+        "en": "The Kosay Studio platform"
+      },
+      "body": {
+        "ar": "الموقع الرسمي اللي يجمع كل الألعاب والمشاريع.",
+        "en": "The official home for every game and project."
+      }
+    },
+    {
+      "state": "now",
+      "project": "techno-revision-tn",
+      "icon": "📚",
+      "title": {
+        "ar": "Techno Révision TN",
+        "en": "Techno Révision TN"
+      },
+      "body": {
+        "ar": "منصّة مراجعة للتلامذة، قيد التطوير.",
+        "en": "A revision platform for students, in development."
+      }
+    },
+    {
+      "state": "locked",
+      "project": "next-game",
+      "icon": "🔒",
+      "title": {
+        "ar": "المرحلة الجاية",
+        "en": "Next level"
+      },
+      "body": {
+        "ar": "لعبة جديدة… مازال سرّ.",
+        "en": "A new game… still a secret."
+      }
+    }
+  ]
+}

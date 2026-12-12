@@ -33,7 +33,7 @@ if (fs.existsSync(techno) && (!only || only === 'cover-techno')) {
 if (!only || only === 'og') {
   for (const [name, w, h, sc] of [['site-desktop', 1440, 900, 1], ['site-mobile', 390, 844, 2]]) {
     await page.setViewport({ width: w, height: h, deviceScaleFactor: sc });
-    await page.goto('http://localhost:5200/?lang=ar', { waitUntil: 'networkidle0' });
+    await page.goto('http://localhost:5200/?lang=ar&noloader', { waitUntil: 'networkidle0' });
     await page.evaluate(() => { localStorage.clear(); });
     await new Promise((res) => setTimeout(res, 2600));
     await page.evaluate(() => document.querySelectorAll('.reveal').forEach((e) => e.classList.add('in')));
