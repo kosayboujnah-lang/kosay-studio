@@ -98,6 +98,14 @@ try { if (ld) JSON.parse(ld[1]); else fail('index.html: ناقص JSON-LD'); } ca
 // 4ج) كتابة ملفات JS سليمة
 for (const f of walk0().filter((f) => /\.m?js$/.test(f))) { try { execFileSync(process.execPath, ['--check', path.join(ROOT, f)], { stdio: 'pipe' }); } catch (e) { fail(`${f}: خطأ في الكتابة\n${e.stderr}`); } }
 
+// 4د) الأيقونة الرسمية في كل الصفحات
+for (const f of ['index.html', '404.html']) {
+  const h = read(f);
+  for (const need of ['href="/favicon.ico"', 'sizes="16x16"', 'sizes="32x32"', 'sizes="48x48"', 'rel="apple-touch-icon" sizes="180x180"']) if (!h.includes(need)) fail(`${f}: ناقص الأيقونة ${need}`);
+}
+for (const p of ['favicon.ico', 'apple-touch-icon.png', 'assets/icons/icon-192.png', 'assets/icons/icon-512.png']) if (!exists(p)) fail(`الأيقونة ناقصة: ${p}`);
+for (const ic of JSON.parse(read('site.webmanifest')).icons || []) if (!exists(ic.src)) fail(`site.webmanifest: ${ic.src} ناقص`);
+
 // 5) ما فماش أسرار
 const SECRET = /(api[_-]?key|secret[_-]?key|password|token)\s*[:=]\s*['"][^'"]{8,}/i;
 for (const f of walk('.').filter((f) => /\.(js|mjs|json|html|css|md)$/.test(f))) if (SECRET.test(read(f))) fail(`${f}: يشبه لمفتاح سرّي — نحّيه`);
