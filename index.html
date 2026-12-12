@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>KOSAY STUDIO — ألعاب، تطبيقات وتجارب رقمية</title>
+  <meta name="description" content="الاستوديو الرسمي لـ Kosay: ألعاب وتطبيقات ومواقع بروح تونسية، مصنوعة بحبّ.">
+  <meta name="theme-color" content="#0F0F12">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="KOSAY STUDIO">
+  <meta property="og:description" content="Games · Apps · Digital Experiences — ألعاب · تطبيقات · تجارب رقمية">
+  <meta property="og:image" content="/assets/brand/og-1200x630.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/brand/icon-512.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/assets/fonts/alexandria-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/alexandria-arabic-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="module" src="/js/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="nav.home">الرئيسية</a>
+
+  <header class="nav" id="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="#home" aria-label="KOSAY STUDIO">
+        <span class="brand-mark" data-logo-mark></span>
+        <span class="brand-word">KOSAY <b>STUDIO</b></span>
+      </a>
+      <nav class="links" id="links" aria-label="main">
+        <a href="#home" data-i18n="nav.home">الرئيسية</a>
+        <a href="#about" data-i18n="nav.about">من نحن</a>
+        <a href="#games" data-i18n="nav.games">الألعاب</a>
+        <a href="#apps" data-i18n="nav.apps">التطبيقات</a>
+        <a href="#projects" data-i18n="nav.projects">المشاريع</a>
+        <a href="#soon" data-i18n="nav.soon">قريبًا</a>
+        <a href="#updates" data-i18n="nav.updates">التحديثات</a>
+      </nav>
+      <div class="nav-tools">
+        <button class="lang" id="lang" type="button" data-i18n="lang.switch">English</button>
+        <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="links"><span></span><span></span><span class="sr" data-i18n="nav.menu">القائمة</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- الرئيسية -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true"><div class="grid"></div><div class="glow g1"></div><div class="glow g2"></div><div class="floaters" id="floaters"></div></div>
+      <div class="wrap hero-in">
+        <div class="hero-logo" id="heroLogo" role="img" aria-label="KOSAY STUDIO"></div>
+        <p class="kicker reveal" data-i18n="hero.kicker">استوديو ألعاب وتطبيقات مستقل</p>
+        <h1 class="hero-title reveal" data-i18n="hero.title">نصنعو ألعاب وتجارب رقمية <em>تفرّح</em></h1>
+        <p class="lead reveal" data-i18n="hero.lead"></p>
+        <div class="cta reveal">
+          <a class="btn primary" href="#games" data-i18n="hero.cta.games">اكتشف الألعاب</a>
+          <a class="btn ghost" id="heroPlay" href="https://tfadlika.vercel.app" target="_blank" rel="noopener" data-i18n="hero.cta.play">العب تفدليكة</a>
+        </div>
+        <dl class="stats reveal" id="stats"></dl>
+      </div>
+      <div class="wrap">
+        <figure class="banner-show reveal" id="bannerShow">
+          <img src="/assets/brand/kosay-studio-banner-1920x1080.webp" width="1920" height="1080" alt="KOSAY STUDIO banner" decoding="async">
+        </figure>
+      </div>
+    </section>
+
+    <!-- اللعبة المميّزة -->
+    <section class="wrap featured" id="featured" aria-live="polite"></section>
+
+    <!-- من نحن -->
+    <section class="section" id="about">
+      <div class="wrap about">
+        <div class="about-text">
+          <p class="kicker reveal" data-i18n="about.kicker">من نحن</p>
+          <h2 class="h2 reveal" data-i18n="about.title">استوديو صغير، أفكار كبيرة</h2>
+          <p class="reveal" data-i18n="about.p1"></p>
+          <p class="reveal" data-i18n="about.p2"></p>
+        </div>
+        <ul class="values">
+          <li class="reveal"><span>🇹🇳</span><b data-i18n="about.v1.t"></b><p data-i18n="about.v1.d"></p></li>
+          <li class="reveal"><span>⚡</span><b data-i18n="about.v2.t"></b><p data-i18n="about.v2.d"></p></li>
+          <li class="reveal"><span>👨‍👩‍👧</span><b data-i18n="about.v3.t"></b><p data-i18n="about.v3.d"></p></li>
+          <li class="reveal"><span>🌱</span><b data-i18n="about.v4.t"></b><p data-i18n="about.v4.d"></p></li>
+        </ul>
+      </div>
+      <div class="wrap brandkit">
+        <div class="bk-head reveal"><h3 data-i18n="brand.title">الهوية البصرية</h3><p data-i18n="brand.desc"></p></div>
+        <div class="bk-grid" id="brandkit"></div>
+      </div>
+    </section>
+
+    <!-- الألعاب -->
+    <section class="section" id="games">
+      <div class="wrap"><p class="kicker reveal" data-i18n="games.kicker"></p><h2 class="h2 reveal" data-i18n="games.title"></h2><div class="cards" data-list="games"></div></div>
+    </section>
+
+    <!-- التطبيقات -->
+    <section class="section" id="apps">
+      <div class="wrap"><p class="kicker reveal" data-i18n="apps.kicker"></p><h2 class="h2 reveal" data-i18n="apps.title"></h2><div class="cards" data-list="apps" data-empty="apps.empty"></div></div>
+    </section>
+
+    <!-- المشاريع -->
+    <section class="section" id="projects">
+      <div class="wrap"><p class="kicker reveal" data-i18n="projects.kicker"></p><h2 class="h2 reveal" data-i18n="projects.title"></h2><div class="cards" data-list="projects"></div></div>
+    </section>
+
+    <!-- قريبًا -->
+    <section class="section" id="soon">
+      <div class="wrap"><p class="kicker reveal" data-i18n="soon.kicker"></p><h2 class="h2 reveal" data-i18n="soon.title"></h2><div class="cards" data-list="soon"></div></div>
+    </section>
+
+    <!-- التحديثات -->
+    <section class="section" id="updates">
+      <div class="wrap"><p class="kicker reveal" data-i18n="updates.kicker"></p><h2 class="h2 reveal" data-i18n="updates.title"></h2><ol class="timeline" id="timeline"></ol></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap foot-in">
+      <a class="brand" href="#home" aria-label="KOSAY STUDIO"><span class="brand-mark" data-logo-mark></span><span class="brand-word">KOSAY <b>STUDIO</b></span></a>
+      <p data-i18n="footer.tag"></p>
+      <p class="muted"><span data-i18n="footer.made"></span> · © <span id="year">2026</span> KOSAY STUDIO</p>
+      <a class="totop" href="#home" data-i18n="footer.top"></a>
+    </div>
+  </footer>
+
+  <dialog class="modal" id="modal" aria-labelledby="mTitle">
+    <form method="dialog"><button class="m-close" value="close" aria-label="close">✕</button></form>
+    <div class="m-body" id="mBody"></div>
+  </dialog>
+
+  <noscript><p style="padding:24px;text-align:center">فعّل JavaScript باش تشوف المشاريع · Enable JavaScript to see the projects.</p></noscript>
+</body>
+</html>

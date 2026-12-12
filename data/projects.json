@@ -1,0 +1,80 @@
+{
+  "_help": "سجلّ المشاريع المركزي. باش تزيد مشروع: انسخ عنصر من projects وبدّل القيم، وحطّ الصورة في assets/projects/<id>/. شوف README.md.",
+  "types": ["game", "app", "web"],
+  "statuses": ["live", "beta", "dev", "soon"],
+  "projects": [
+    {
+      "id": "tfadlika",
+      "type": "game",
+      "status": "live",
+      "featured": true,
+      "year": 2026,
+      "title": { "ar": "تفدليكة", "en": "Tfadlika" },
+      "tagline": { "ar": "شوية تخمام، برشة ضحك!", "en": "A little thinking, a lot of laughs!" },
+      "description": {
+        "ar": "منصّة ترفيهية تونسية تجمع العايلة: ألغاز، نكت، أمثال شعبية، تحدّي السرعة، عجلة التفدليك، ألعاب صغيرة وفازة النهار، مع فلفول القطّوس بالشاشية. تخدم على التليفون والكمبيوتر، تتثبّت كتطبيق وتخدم حتى بلا إنترنت.",
+        "en": "A Tunisian family-entertainment game: riddles, jokes, folk proverbs, a speed challenge, a prize wheel, mini-games and a daily question, hosted by Felfoul, the cat in a red chechia. Runs on phone and desktop, installs as an app and works offline."
+      },
+      "cover": "assets/projects/tfadlika/cover.webp",
+      "url": "https://tfadlika.vercel.app",
+      "tags": ["PWA", "HTML · CSS · JS", "Offline"],
+      "platforms": ["Web", "Android", "iOS", "Desktop"],
+      "accent": "#FFDA35"
+    },
+    {
+      "id": "techno-revision-tn",
+      "type": "web",
+      "status": "dev",
+      "featured": false,
+      "year": 2026,
+      "title": { "ar": "Techno Révision TN", "en": "Techno Révision TN" },
+      "tagline": { "ar": "منصّة مراجعة التربية التكنولوجية", "en": "A technology-education revision platform" },
+      "description": {
+        "ar": "موقع لمراجعة مادة التربية التكنولوجية للسابعة أساسي والأولى ثانوي: دروس مبسّطة، رسومات تفاعلية، أكثر من 200 تمرين، فروض تجريبية بمؤقّت، ومراجعة ليلة الامتحان. يخدم بلا إنترنت وبلا حساب.",
+        "en": "A revision site for Tunisian technology-education classes (7th grade and 1st year secondary): simple lessons, interactive diagrams, 200+ exercises, timed mock exams and a night-before-the-exam review. Works offline, no account needed."
+      },
+      "cover": "assets/projects/techno-revision-tn/cover.webp",
+      "url": "",
+      "tags": ["Education", "Interactive", "Offline"],
+      "platforms": ["Web"],
+      "accent": "#48C6FF"
+    },
+    {
+      "id": "kosay-studio",
+      "type": "web",
+      "status": "live",
+      "featured": false,
+      "year": 2026,
+      "title": { "ar": "موقع KOSAY STUDIO", "en": "KOSAY STUDIO website" },
+      "tagline": { "ar": "المنصّة الرسمية متاع الاستوديو", "en": "The studio's official platform" },
+      "description": {
+        "ar": "الموقع اللي تقرا فيه توّا: يجمع كل ألعاب وتطبيقات ومشاريع الاستوديو في بلاصة وحدة، بالعربي والإنجليزي، ويتزاد فيه أي مشروع جديد من ملف واحد.",
+        "en": "The site you are on: every game, app and project from the studio in one place, in Arabic and English, with new projects added from a single data file."
+      },
+      "cover": "assets/brand/og-1200x630.webp",
+      "url": "/",
+      "tags": ["Bilingual", "Data-driven", "Fast"],
+      "platforms": ["Web"],
+      "accent": "#FF4747"
+    },
+    {
+      "id": "next-game",
+      "type": "game",
+      "status": "soon",
+      "featured": false,
+      "year": 2027,
+      "secret": true,
+      "title": { "ar": "اللعبة الجاية", "en": "The next game" },
+      "tagline": { "ar": "سرّ… مازال نطبخو فيه 🤫", "en": "A secret still in the oven 🤫" },
+      "description": {
+        "ar": "لعبة جديدة من KOSAY STUDIO في طور التحضير. تابع قسم التحديثات باش تعرف أوّل واحد.",
+        "en": "A new KOSAY STUDIO game is in the works. Follow the updates section to hear about it first."
+      },
+      "cover": "",
+      "url": "",
+      "tags": [],
+      "platforms": [],
+      "accent": "#FFDA35"
+    }
+  ]
+}

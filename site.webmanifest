@@ -1,0 +1,13 @@
+{
+  "name": "KOSAY STUDIO",
+  "short_name": "KOSAY",
+  "description": "Games · Apps · Digital Experiences",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F0F12",
+  "theme_color": "#0F0F12",
+  "icons": [
+    { "src": "/assets/brand/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/brand/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
