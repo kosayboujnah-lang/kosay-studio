@@ -29,6 +29,20 @@ if (fs.existsSync(techno) && (!only || only === 'cover-techno')) {
   console.log('techno-shot.png');
 }
 
+// لقطات من الموقع نفسو (لصورة المشاركة)
+if (!only || only === 'og') {
+  for (const [name, w, h, sc] of [['site-desktop', 1440, 900, 1], ['site-mobile', 390, 844, 2]]) {
+    await page.setViewport({ width: w, height: h, deviceScaleFactor: sc });
+    await page.goto('http://localhost:5200/?lang=ar', { waitUntil: 'networkidle0' });
+    await page.evaluate(() => { localStorage.clear(); });
+    await new Promise((res) => setTimeout(res, 2600));
+    await page.evaluate(() => document.querySelectorAll('.reveal').forEach((e) => e.classList.add('in')));
+    await new Promise((res) => setTimeout(res, 900));
+    await page.screenshot({ path: path.join(ROOT, 'brand/src/' + name + '.png') });
+    console.log(name + '.png');
+  }
+}
+
 await page.setViewport({ width: 1400, height: 900 });
 await page.goto(BASE, { waitUntil: 'networkidle0' });
 const list = await page.$$eval('.d', (ds) => ds.map((d) => ({ id: d.id, out: d.dataset.out, w: d.offsetWidth, h: d.offsetHeight })));

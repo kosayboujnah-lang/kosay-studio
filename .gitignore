@@ -6,3 +6,5 @@ node_modules/
 .DS_Store
 Thumbs.db
 brand/src/techno-shot.png
+brand/src/site-desktop.png
+brand/src/site-mobile.png

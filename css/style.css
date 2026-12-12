@@ -146,11 +146,12 @@ html[dir="ltr"] .hero-title em::after{--from:left}
 .brandkit{margin-top:64px}
 .bk-head h3{font:900 24px/1.3 var(--head)}
 .bk-head p{color:var(--muted);margin:4px 0 20px}
-.bk-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.bk-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .bk{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
 .bk .th{aspect-ratio:16/9;background:#0b0b0e;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.bk .th img{width:100%;height:100%;object-fit:contain}
-.bk .meta{padding:12px 14px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.bk .th img{width:100%;height:100%;object-fit:cover}
+.bk .meta{padding:14px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.bk .meta p{color:var(--muted);font-size:14px;line-height:1.5;margin-top:4px}
 .bk .meta b{font:700 14px/1.3 var(--head)}
 .bk .meta small{display:block;color:var(--dim);font-size:12px;direction:ltr;text-align:start}
 .bk a{font:700 13px/1 var(--head);color:var(--yellow);padding:8px 12px;border-radius:999px;border:1px solid rgba(255,218,53,.3);white-space:nowrap}
@@ -196,6 +197,9 @@ html[dir="ltr"] .hero-title em::after{--from:left}
 .footer{margin-top:130px;border-top:1px solid var(--line);padding:44px 0 50px;background:linear-gradient(transparent,rgba(255,218,53,.03))}
 .foot-in{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
 .foot-in .brand{margin-bottom:6px}
+.btn.yt{margin-top:8px}.btn svg,.social svg{width:20px;height:20px;fill:currentColor;flex:none}
+.social{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;border:1px solid var(--line2);font:700 14px/1 var(--head);direction:ltr;transition:background .2s,border-color .2s}
+.social:hover{background:var(--red);border-color:var(--red)}
 .totop{font:700 14px/1 var(--head);color:var(--yellow);margin-top:8px}
 
 /* ---------- النافذة ---------- */
@@ -230,7 +234,6 @@ html[dir="ltr"] .hero-title em::after{--from:left}
   .burger{display:block}
   .nav-tools{margin-inline-start:auto}
   .about{grid-template-columns:1fr}
-  .bk-grid{grid-template-columns:1fr 1fr}
   .feat{grid-template-columns:1fr}
 }
 @media (max-width:560px){

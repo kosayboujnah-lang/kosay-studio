@@ -1,3 +1,4 @@
-brand/
-scripts/
+/brand/
+/scripts/
+/exports/
 README.md

@@ -102,12 +102,10 @@ function renderTimeline() {
 }
 const KIT = [
   ['brand.main', 'kosay-studio-banner-1920x1080', '1920×1080'],
-  ['brand.yt', 'kosay-studio-banner-youtube-2560x1440', '2560×1440'],
-  ['brand.x', 'kosay-studio-header-1500x500', '1500×500'],
   ['brand.og', 'og-1200x630', '1200×630'],
 ];
 function renderKit() {
-  $('#brandkit').innerHTML = KIT.map(([k, f, s]) => `<div class="bk reveal"><div class="th"><img src="/assets/brand/${f}.webp" alt="${esc(t(k))}" loading="lazy" decoding="async"></div><div class="meta"><div><b>${t(k)}</b><small>${s} · PNG</small></div><a href="/assets/brand/${f}.png" download>⬇ ${t('brand.dl')}</a></div></div>`).join('');
+  $('#brandkit').innerHTML = KIT.map(([k, f, s]) => `<div class="bk reveal"><div class="th"><img src="/assets/brand/${f}.webp" alt="${esc(t(k))}" loading="lazy" decoding="async" width="1920" height="1080"></div><div class="meta"><div><b>${t(k)}</b><small>${s} · PNG</small><p>${t(k + '.d')}</p></div><a href="/assets/brand/${f}.png" download>⬇ ${t('brand.dl')}</a></div></div>`).join('');
 }
 function renderData() { renderStats(); renderFeatured(); renderLists(); renderTimeline(); renderKit(); observeReveal(); bindTilt(); }
 
