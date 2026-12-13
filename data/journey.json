@@ -44,15 +44,15 @@
     },
     {
       "state": "now",
-      "project": "techno-revision-tn",
+      "project": "durus-revision",
       "icon": "📚",
       "title": {
-        "ar": "Techno Révision TN",
-        "en": "Techno Révision TN"
+        "ar": "Durus Revision",
+        "en": "Durus Revision"
       },
       "body": {
-        "ar": "منصّة مراجعة للتلامذة، قيد التطوير.",
-        "en": "A revision platform for students, in development."
+        "ar": "منصّة دروس وتمارين مجانية للتلامذة حسب البرنامج التونسي. منشورة، والمحتوى يتزاد بالتدريج.",
+        "en": "A free lessons and exercises platform for Tunisian students. Live, with content added step by step."
       }
     },
     {

@@ -2,10 +2,26 @@
   "_help": "أخبار الاستوديو. الأحدث يطلع الأوّل (حسب date). project اختياري: id من projects.json.",
   "updates": [
     {
+      "date": "2026-12-13",
+      "kind": "launch",
+      "project": "durus-revision",
+      "title": {
+        "ar": "Durus Revision منشورة: دروس وتمارين مجانية",
+        "en": "Durus Revision is live: free lessons and exercises"
+      },
+      "body": {
+        "ar": "منصّة مراجعة مجانية حسب البرنامج التونسي للسابعة والثامنة والتاسعة أساسي والأولى ثانوي: دروس، 426 تمرين بإصلاح آلي، فروض واختبارات تجريبية، وألعاب ونقاط. بلا حساب.",
+        "en": "A free revision platform following the Tunisian curriculum for 7th to 9th grade and 1st year secondary: lessons, 426 auto-corrected exercises, tests, mock exams, games and points. No account needed."
+      }
+    },
+    {
       "date": "2026-12-12",
       "kind": "launch",
       "project": "kosay-studio",
-      "title": { "ar": "إطلاق الموقع الرسمي لـ Kosay Studio", "en": "Kosay Studio's official website is live" },
+      "title": {
+        "ar": "إطلاق الموقع الرسمي لـ Kosay Studio",
+        "en": "Kosay Studio's official website is live"
+      },
       "body": {
         "ar": "من اليوم، كل ألعاب وتطبيقات ومشاريع الاستوديو في بلاصة وحدة، بالعربي والإنجليزي.",
         "en": "From today, every game, app and project from the studio lives in one place, in Arabic and English."
@@ -15,7 +31,10 @@
       "date": "2026-12-12",
       "kind": "video",
       "project": "tfadlika",
-      "title": { "ar": "فيديو شرح تفدليكة جاهز", "en": "The Tfadlika tutorial video is ready" },
+      "title": {
+        "ar": "فيديو شرح تفدليكة جاهز",
+        "en": "The Tfadlika tutorial video is ready"
+      },
       "body": {
         "ar": "فيديو يشرح اللعبة خطوة بخطوة، بالتعليق التونسي، في نسخة عرضية ونسخة عمودية.",
         "en": "A step-by-step walkthrough of the game with Tunisian narration, in landscape and vertical versions."
@@ -25,7 +44,10 @@
       "date": "2026-12-12",
       "kind": "release",
       "project": "tfadlika",
-      "title": { "ar": "تفدليكة متاحة للعب", "en": "Tfadlika is out" },
+      "title": {
+        "ar": "تفدليكة متاحة للعب",
+        "en": "Tfadlika is out"
+      },
       "body": {
         "ar": "أوّل لعبة من الاستوديو: ألغاز ونكت وأمثال تونسية للعايلة الكل. تخدم على التليفون والكمبيوتر وتتثبّت كتطبيق.",
         "en": "The studio's first game: Tunisian riddles, jokes and proverbs for the whole family. Plays on phone and desktop and installs as an app."

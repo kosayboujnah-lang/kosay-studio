@@ -5,6 +5,6 @@ node_modules/
 *.log
 .DS_Store
 Thumbs.db
-brand/src/techno-shot.png
+brand/src/durus-shot.png
 brand/src/site-desktop.png
 brand/src/site-mobile.png

@@ -18,15 +18,15 @@ const only = process.argv[2];
 const browser = await puppeteer.launch({ executablePath: CHROME, args: ['--hide-scrollbars', '--font-render-hinting=none', '--allow-file-access-from-files'] });
 const page = await browser.newPage();
 
-// لقطة من موقع Techno Révision TN (يخدم من الملف مباشرة)
-const techno = path.resolve(ROOT, '../techno-revision-tn/index.html');
-const shot = path.join(ROOT, 'brand/src/techno-shot.png');
-if (fs.existsSync(techno) && (!only || only === 'cover-techno')) {
+// لقطة من موقع Durus Revision المنشور (الموقع الحقيقي)
+const DURUS = process.env.DURUS_URL || 'https://durus-revision.vercel.app/';
+const shot = path.join(ROOT, 'brand/src/durus-shot.png');
+if (!only || only === 'cover-durus') {
   await page.setViewport({ width: 1280, height: 760, deviceScaleFactor: 1 });
-  await page.goto(pathToFileURL(techno).href, { waitUntil: 'networkidle0' });
-  await new Promise((r) => setTimeout(r, 1200));
+  await page.goto(DURUS, { waitUntil: 'networkidle0' });
+  await new Promise((r) => setTimeout(r, 1500));
   await page.screenshot({ path: shot });
-  console.log('techno-shot.png');
+  console.log('durus-shot.png');
 }
 
 // لقطات من الموقع نفسو (لصورة المشاركة)
@@ -55,6 +55,8 @@ for (const d of list) {
   const file = path.join(OUT, d.out);
   fs.mkdirSync(path.dirname(file), { recursive: true });
   await page.screenshot({ path: file, clip: { x: 0, y: 0, width: d.w, height: d.h } });
+  // أغلفة المشاريع: نسخة webp كذلك (هي اللي يستعملها الموقع)
+  if (file.includes(path.join('assets', 'projects'))) await page.screenshot({ path: file.replace(/\.png$/, '.webp'), type: 'webp', quality: 86, clip: { x: 0, y: 0, width: d.w, height: d.h } });
   console.log(path.relative(ROOT, file), `${d.w}x${d.h}`, Math.round(fs.statSync(file).size / 1024) + 'KB');
 }
 await browser.close();

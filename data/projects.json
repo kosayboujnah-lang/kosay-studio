@@ -106,55 +106,65 @@
       ]
     },
     {
-      "id": "techno-revision-tn",
+      "id": "durus-revision",
       "type": "web",
-      "status": "dev",
+      "status": "live",
       "featured": false,
       "year": 2026,
       "title": {
-        "ar": "Techno Révision TN",
-        "en": "Techno Révision TN"
+        "ar": "Durus Revision",
+        "en": "Durus Revision"
       },
       "tagline": {
-        "ar": "منصّة مراجعة التربية التكنولوجية",
-        "en": "A technology-education revision platform"
+        "ar": "دروس مجانية حسب البرنامج التونسي",
+        "en": "Free lessons following the Tunisian curriculum"
       },
       "description": {
-        "ar": "موقع لمراجعة مادة التربية التكنولوجية للسابعة أساسي والأولى ثانوي: دروس مبسّطة، رسومات تفاعلية، أكثر من 200 تمرين، فروض تجريبية بمؤقّت، ومراجعة ليلة الامتحان. يخدم بلا إنترنت وبلا حساب.",
-        "en": "A revision site for Tunisian technology-education classes (7th grade and 1st year secondary): simple lessons, interactive diagrams, 200+ exercises, timed mock exams and a night-before-the-exam review. Works offline, no account needed."
+        "ar": "منصّة مجانية لمراجعة دروس السابعة والثامنة والتاسعة أساسي والأولى ثانوي حسب البرنامج التونسي الرسمي: دروس مفصّلة بالرسومات، تمارين تفاعلية بإصلاح آلي، فروض مراقبة وتأليفية، اختبارات تجريبية، ألعاب مراجعة ونقاط وإنجازات. بلا حساب، والتقدّم يتحفظ على جهازك فقط. المحتوى يتزاد بالتدريج: التربية التكنولوجية جاهزة للمستويات الكل، والرياضيات بدات بالسابعة.",
+        "en": "A free revision platform for Tunisian 7th, 8th and 9th grade and 1st year secondary, following the official curriculum: detailed illustrated lessons, auto-corrected interactive exercises, mock tests and timed exams, revision games, points and achievements. No account; progress stays on your device. Content grows step by step: technology education is ready for every level, and maths has started with 7th grade."
       },
-      "cover": "assets/projects/techno-revision-tn/cover.webp",
-      "url": "",
+      "cover": "assets/projects/durus-revision/cover.webp",
+      "url": "https://durus-revision.vercel.app",
       "tags": [
         "Education",
-        "Interactive",
-        "Offline"
+        "HTML · CSS · JS",
+        "No account"
       ],
       "platforms": [
-        "Web"
+        "Web",
+        "Android",
+        "iOS",
+        "Desktop"
       ],
       "accent": "#48C6FF",
       "genre": {
         "ar": "منصّة تعليمية",
         "en": "Learning platform"
       },
+      "released": "2026-12-13",
       "developer": "Kosay Studio",
       "features": {
         "ar": [
-          "دروس مبسّطة",
-          "رسومات تفاعلية",
-          "أكثر من 200 تمرين",
-          "فروض تجريبية بمؤقّت",
-          "مراجعة ليلة الامتحان",
-          "يخدم بلا إنترنت وبلا حساب"
+          "4 مستويات: 7 و8 و9 أساسي و1 ثانوي",
+          "دروس مفصّلة بالرسومات",
+          "426 تمرين تفاعلي بإصلاح آلي",
+          "29 فرض مراقبة وتأليفي بمؤقّت",
+          "اختبارات تجريبية لكل ثلاثي",
+          "تحدّي السرعة وبطاقات المراجعة",
+          "نقاط ومستويات وإنجازات",
+          "وضع ليلي، عربي وفرنسي",
+          "بلا حساب، التقدّم على جهازك"
         ],
         "en": [
-          "Simple lessons",
-          "Interactive diagrams",
-          "200+ exercises",
-          "Timed mock exams",
-          "Night-before-the-exam review",
-          "Works offline, no account"
+          "4 levels: 7th, 8th, 9th grade and 1st year secondary",
+          "Detailed illustrated lessons",
+          "426 auto-corrected interactive exercises",
+          "29 timed tests and exams",
+          "Mock tests for every term",
+          "Speed challenge and flashcards",
+          "Points, levels and achievements",
+          "Dark mode, Arabic and French",
+          "No account; progress stays on your device"
         ]
       }
     },

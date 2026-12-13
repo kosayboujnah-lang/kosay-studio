@@ -180,14 +180,14 @@ function renderFootGames() {
 }
 
 // ---------- المطوّر ----------
-const ALL = ['tfadlika', 'kosay-studio', 'techno-revision-tn'];
+const ALL = ['tfadlika', 'kosay-studio', 'durus-revision'];
 const SKILLS = [
   { i: '🧱', n: { ar: 'HTML5', en: 'HTML5' }, used: ALL },
   { i: '🎨', n: { ar: 'CSS والحركة', en: 'CSS & animation' }, used: ALL },
   { i: '⚙️', n: { ar: 'JavaScript', en: 'JavaScript' }, used: ALL },
   { i: '✏️', n: { ar: 'رسم وتحريك SVG', en: 'SVG & motion' }, used: ['tfadlika', 'kosay-studio'] },
   { i: '🔊', n: { ar: 'Web Audio API', en: 'Web Audio API' }, used: ['tfadlika', 'kosay-studio'] },
-  { i: '📶', n: { ar: 'PWA وبلا إنترنت', en: 'PWA & offline' }, used: ['tfadlika', 'techno-revision-tn'] },
+  { i: '📶', n: { ar: 'PWA وبلا إنترنت', en: 'PWA & offline' }, used: ['tfadlika', 'durus-revision'] },
   { i: '🎮', n: { ar: 'تصميم الألعاب', en: 'Game design' }, used: ['tfadlika'] },
   { i: '🟩', n: { ar: 'Node.js', en: 'Node.js' }, used: ['tfadlika', 'kosay-studio'] },
   { i: '🌿', n: { ar: 'Git و GitHub', en: 'Git & GitHub' }, used: ['tfadlika', 'kosay-studio'] },
