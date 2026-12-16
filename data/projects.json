@@ -189,7 +189,7 @@
       "cover": "assets/projects/kosay-voice-studio/cover.webp",
       "url": "https://kosay-studio.vercel.app/voice",
       "download": {
-        "url": "https://github.com/kosayboujnah-lang/kosay-voice-studio/releases/download/v2.0.0/KosayVoiceStudio-Setup-2.0.0.exe",
+        "url": "https://github.com/kosayboujnah-lang/kosay-voice-studio/releases/latest",
         "label": {
           "ar": "تنزيل لـ Windows",
           "en": "Download for Windows"
