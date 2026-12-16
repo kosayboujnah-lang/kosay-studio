@@ -169,6 +169,78 @@
       }
     },
     {
+      "id": "kosay-voice-studio",
+      "type": "app",
+      "status": "live",
+      "featured": false,
+      "year": 2026,
+      "title": {
+        "ar": "Kosay Voice Studio",
+        "en": "Kosay Voice Studio"
+      },
+      "tagline": {
+        "ar": "حوّل النص إلى صوت، مجانًا وبدون إعلانات",
+        "en": "Text to speech: free, no ads"
+      },
+      "description": {
+        "ar": "استوديو أصوات من Kosay Studio: 20 صوتًا بالعربية والتونسية والفرنسية والإنجليزية، إعدادات جاهزة (كرتوني، راوي، روبوت، استوديو…)، أدوات للطبقة والسرعة والصدى، موجة صوتية تفاعلية، وحفظ MP3 وWAV. يعمل في المتصفّح، ومعه تطبيق Windows يولّد كلّ الأصوات دون إنترنت.",
+        "en": "A voice studio by Kosay Studio: 20 voices in Arabic, Tunisian, French and English, presets (cartoon, narrator, robot, studio…), pitch, speed and echo tools, an interactive waveform, and MP3/WAV export. Runs in the browser, with a Windows app that generates every voice offline."
+      },
+      "cover": "assets/projects/kosay-voice-studio/cover.webp",
+      "url": "https://kosay-studio.vercel.app/voice",
+      "download": {
+        "url": "https://github.com/kosayboujnah-lang/kosay-voice-studio/releases/download/v2.0.0/KosayVoiceStudio-Setup-2.0.0.exe",
+        "label": {
+          "ar": "تنزيل لـ Windows",
+          "en": "Download for Windows"
+        }
+      },
+      "tags": [
+        "Text to speech",
+        "Piper · ONNX",
+        "Offline"
+      ],
+      "platforms": [
+        "Web",
+        "Windows"
+      ],
+      "accent": "#FF9A3E",
+      "genre": {
+        "ar": "أداة صوت وتعليق صوتي",
+        "en": "Voice & voice-over tool"
+      },
+      "released": "2026-12-16",
+      "developer": "Kosay Studio",
+      "features": {
+        "ar": [
+          "20 صوتًا بأربع لغات",
+          "صوت فلفول التونسي",
+          "7 إعدادات جاهزة",
+          "أدوات الطبقة والسرعة والصدى والروبوت",
+          "موجة صوتية تفاعلية",
+          "تنزيل MP3 وWAV",
+          "تطبيق Windows يعمل دون إنترنت",
+          "مجاني وبدون إعلانات"
+        ],
+        "en": [
+          "20 voices in 4 languages",
+          "Felfoul's Tunisian voice",
+          "7 presets",
+          "Pitch, speed, echo and robot tools",
+          "Interactive waveform",
+          "MP3 and WAV download",
+          "Offline Windows app",
+          "Free, no ads"
+        ]
+      },
+      "shots": [
+        "assets/projects/kosay-voice-studio/shots/hero.webp",
+        "assets/projects/kosay-voice-studio/shots/wave.webp",
+        "assets/projects/kosay-voice-studio/shots/presets.webp",
+        "assets/projects/kosay-voice-studio/shots/voices.webp"
+      ]
+    },
+    {
       "id": "kosay-studio",
       "type": "web",
       "status": "live",

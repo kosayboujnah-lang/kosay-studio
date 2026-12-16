@@ -103,6 +103,8 @@ function playBtn(p, size = 'sm') {
   const href = ext ? `${p.url}${p.url.includes('?') ? '&' : '/?'}ref=kosay-studio` : p.url;
   return `<a class="btn primary ${size}" href="${esc(href)}"${ext ? ' target="_blank" rel="noopener"' : ''} data-play="${esc(p.id)}">${label}</a>`;
 }
+// optional direct download (e.g. a Windows installer): p.download = { url, label: {ar, en} }
+const dlBtn = (p, size = 'sm') => (p.download?.url ? `<a class="btn ghost ${size}" href="${esc(p.download.url)}" rel="noopener" data-dl="${esc(p.id)}"><i aria-hidden="true">⬇</i> ${esc(L(p.download.label))}</a>` : '');
 const moreBtn = (p, size = 'sm') => (p.secret ? '' : `<button class="btn ghost ${size}" type="button" data-open="${esc(p.id)}">${t('card.more')}</button>`);
 const shotsHtml = (p) => (p.shots || []).map((s, i) => `<img src="${esc(s)}" alt="" loading="lazy" decoding="async"${i === 0 ? ' class="on"' : ''}>`).join('');
 const byChip = () => `<span class="chip by"><span class="flag">${FLAG}</span>${t('card.by')} Kosay Studio</span>`;
@@ -117,7 +119,7 @@ function card(p) {
     <div class="bd"><h3>${esc(L(p.title))}</h3><div class="tg">${esc(L(p.tagline))}</div><p>${esc(L(p.description))}</p>
       ${building}${how}
       <div class="meta">${p.secret ? '' : byChip()}${p.tags?.length ? p.tags.map((x) => `<span class="chip">${esc(x)}</span>`).join('') : ''}</div>
-      <div class="act">${playBtn(p)}${moreBtn(p)}</div></div>
+      <div class="act">${playBtn(p)}${dlBtn(p)}${moreBtn(p)}</div></div>
   </article>`;
 }
 function renderLists() {
@@ -140,7 +142,7 @@ function renderFeatured() {
     </div>
     <div class="feat-txt"><p class="kicker">★ ${t('featured.kicker')}</p><h3>${esc(L(p.title))}</h3><div class="tg">${esc(L(p.tagline))}</div><p>${esc(L(p.description))}</p>
       <div class="meta">${byChip()}${p.genre ? `<span class="chip">🎮 ${esc(L(p.genre))}</span>` : ''}</div>
-      <div class="row">${playBtn(p, 'lg')}${moreBtn(p, 'lg')}</div></div>
+      <div class="row">${playBtn(p, 'lg')}${dlBtn(p, 'lg')}${moreBtn(p, 'lg')}</div></div>
   </article>`;
 }
 function renderReleases() {
@@ -247,7 +249,7 @@ function renderPage(id) {
         <div class="g-cover">${p.cover ? `<img src="${esc(p.cover)}" alt="${esc(L(p.title))}" width="1280" height="720">` : ''}</div>
         <div class="g-txt"><div class="meta"><span class="badge ${esc(p.status)}">${t('status.' + p.status)}</span>${p.genre ? `<span class="chip">🎮 ${esc(L(p.genre))}</span>` : ''}</div>
           <h2 id="gTitle">${esc(L(p.title))}</h2><div class="tg">${esc(L(p.tagline))}</div><p>${esc(L(p.description))}</p>
-          <div class="row">${playBtn(p, 'lg')}<a class="btn ghost lg" href="#developer" data-meet>${t('page.meetdev')}</a></div>
+          <div class="row">${playBtn(p, 'lg')}${dlBtn(p, 'lg')}<a class="btn ghost lg" href="#developer" data-meet>${t('page.meetdev')}</a></div>
           ${p.url ? '' : `<p class="g-note">${t('page.notyet')}</p>`}
           <a class="g-credit" href="#developer" data-meet><span class="brand-mark">${MARK}</span><span>${t('page.credit')}</span><span class="flag">${FLAG}</span></a>
         </div>
