@@ -183,8 +183,8 @@
         "en": "Text to speech: free, no ads"
       },
       "description": {
-        "ar": "استوديو أصوات من Kosay Studio: 20 صوتًا بالعربية والتونسية والفرنسية والإنجليزية، إعدادات جاهزة (كرتوني، راوي، روبوت، استوديو…)، أدوات للطبقة والسرعة والصدى، موجة صوتية تفاعلية، وحفظ MP3 وWAV. يعمل في المتصفّح، ومعه تطبيق Windows يولّد كلّ الأصوات دون إنترنت.",
-        "en": "A voice studio by Kosay Studio: 20 voices in Arabic, Tunisian, French and English, presets (cartoon, narrator, robot, studio…), pitch, speed and echo tools, an interactive waveform, and MP3/WAV export. Runs in the browser, with a Windows app that generates every voice offline."
+        "ar": "استوديو أصوات من Kosay Studio: 20 صوتًا بالعربية والتونسية والفرنسية والإنجليزية، إعدادات جاهزة (كرتوني، راوي، روبوت، استوديو…)، أدوات للطبقة والسرعة والصدى، موجة صوتية تفاعلية، وحفظ MP3 وWAV. يعمل في المتصفّح، ومعه تطبيق Windows يولّد كلّ الأصوات دون إنترنت، ويصنع صوتك الشخصي من تسجيلك على جهازك فقط.",
+        "en": "A voice studio by Kosay Studio: 20 voices in Arabic, Tunisian, French and English, presets (cartoon, narrator, robot, studio…), pitch, speed and echo tools, an interactive waveform, and MP3/WAV export. Runs in the browser, with a Windows app that generates every voice offline and makes your personal voice from your own recording, on your computer only."
       },
       "cover": "assets/projects/kosay-voice-studio/cover.webp",
       "url": "https://kosay-studio.vercel.app/voice",
