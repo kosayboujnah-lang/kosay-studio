@@ -56,6 +56,20 @@
       }
     },
     {
+      "state": "done",
+      "date": "2026-12-27",
+      "project": "black-chechia",
+      "icon": "🎩",
+      "title": {
+        "ar": "أوّل لعبة 3D: الشاشية السوداء",
+        "en": "First 3D game: The Black Chechia"
+      },
+      "body": {
+        "ar": "لعبة رعب نفسي في حومة تونسيّة عتيقة، للمتصفّح وWindows وAndroid.",
+        "en": "A psychological horror game in an old Tunisian quarter, for browser, Windows and Android."
+      }
+    },
+    {
       "state": "locked",
       "project": "next-game",
       "icon": "🔒",

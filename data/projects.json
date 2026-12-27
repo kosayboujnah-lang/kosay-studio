@@ -106,6 +106,98 @@
       ]
     },
     {
+      "id": "black-chechia",
+      "type": "game",
+      "status": "live",
+      "featured": false,
+      "year": 2026,
+      "title": {
+        "ar": "الشاشية السوداء",
+        "en": "The Black Chechia"
+      },
+      "tagline": {
+        "ar": "ليلة وحدة في المدينة العتيقة",
+        "en": "One night in the medina"
+      },
+      "description": {
+        "ar": "لعبة رعب نفسي وغموض ثلاثيّة الأبعاد، تدور أحداثها في حومة تونسيّة عتيقة. ياسين يرجع بعد سنين الغربة، والجيران يحكيو على راجل بشاشية سوداء. ستّة فصول، أدلّة تلمّها، وثلاثة نهايات. بلا حساب.",
+        "en": "A 3D psychological horror mystery set in an old Tunisian quarter. Yassine comes home after years abroad, and the neighbours whisper about a man in a black chechia. Six chapters, evidence to collect and three endings. No account."
+      },
+      "cover": "assets/projects/black-chechia/cover.webp",
+      "url": "https://black-chechia.vercel.app",
+      "download": {
+        "url": "https://github.com/kosayboujnah-lang/black-chechia/releases/latest",
+        "label": {
+          "ar": "نزّل اللعبة",
+          "en": "Download"
+        }
+      },
+      "tags": [
+        "3D",
+        "Godot 4"
+      ],
+      "platforms": [
+        "Web",
+        "Windows",
+        "Android"
+      ],
+      "accent": "#E3A954",
+      "genre": {
+        "ar": "رعب نفسي وغموض",
+        "en": "Psychological horror mystery"
+      },
+      "released": "2026-12-27",
+      "developer": "Kosay Studio",
+      "play": {
+        "ar": "امشي في الحومة، احكي مع الجيران ولمّ الأدلّة. الأدلّة تبدّل النهاية.",
+        "en": "Walk the quarter, talk to the neighbours and collect evidence. It changes the ending."
+      },
+      "howto": {
+        "ar": [
+          "حلّ اللعبة في المتصفّح، ولا نزّل نسخة Windows ولا Android.",
+          "البس السمّاعات، وعلى الهاتف دوّر الشاشة بالعرض.",
+          "اختار شكل ياسين.",
+          "احكي مع الجيران واقرا الأوراق اللي تلقاها.",
+          "لاحظ شنوّة يتبدّل كي تخرج وترجع."
+        ],
+        "en": [
+          "Open the game in your browser, or download it for Windows or Android.",
+          "Wear headphones, and turn your phone sideways.",
+          "Choose how Yassine looks.",
+          "Talk to the neighbours and read the papers you find.",
+          "Notice what changes when you leave and come back."
+        ]
+      },
+      "features": {
+        "ar": [
+          "6 فصول",
+          "3 نهايات",
+          "أدلّة تبدّل النهاية",
+          "تخصيص شكل البطل",
+          "4 لغات: الدارجة والفصحى والفرنسيّة والإنجليزيّة",
+          "أزرار لمس على الهاتف",
+          "إعداد يخفّف المشاهد المخيفة",
+          "حفظ آلي"
+        ],
+        "en": [
+          "6 chapters",
+          "3 endings",
+          "Evidence that changes the ending",
+          "Customisable hero",
+          "4 languages: Tunisian, Arabic, French and English",
+          "Touch controls on phones",
+          "A setting to soften the scares",
+          "Automatic saving"
+        ]
+      },
+      "shots": [
+        "assets/projects/black-chechia/shots/man.webp",
+        "assets/projects/black-chechia/shots/souk.webp",
+        "assets/projects/black-chechia/shots/door.webp",
+        "assets/projects/black-chechia/shots/house.webp"
+      ]
+    },
+    {
       "id": "durus-revision",
       "type": "web",
       "status": "live",

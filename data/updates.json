@@ -2,6 +2,19 @@
   "_help": "أخبار الاستوديو. الأحدث يطلع الأوّل (حسب date). project اختياري: id من projects.json.",
   "updates": [
     {
+      "date": "2026-12-27",
+      "kind": "launch",
+      "project": "black-chechia",
+      "title": {
+        "ar": "الشاشية السوداء منشورة: لعبة رعب تونسيّة",
+        "en": "The Black Chechia is out: a Tunisian horror game"
+      },
+      "body": {
+        "ar": "لعبة رعب نفسي ثلاثيّة الأبعاد في حومة عتيقة: ستّة فصول وثلاثة نهايات. تتلعب في المتصفّح، ومعاها نسخة Windows ونسخة Android.",
+        "en": "A 3D psychological horror game in an old quarter: six chapters and three endings. Play it in the browser, or get it for Windows and Android."
+      }
+    },
+    {
       "date": "2026-12-13",
       "kind": "launch",
       "project": "durus-revision",
