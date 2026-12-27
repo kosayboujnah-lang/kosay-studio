@@ -104,7 +104,8 @@ function playBtn(p, size = 'sm') {
   return `<a class="btn primary ${size}" href="${esc(href)}"${ext ? ' target="_blank" rel="noopener"' : ''} data-play="${esc(p.id)}">${label}</a>`;
 }
 // optional direct download (e.g. a Windows installer): p.download = { url, label: {ar, en} }
-const dlBtn = (p, size = 'sm') => (p.download?.url ? `<a class="btn ghost ${size}" href="${esc(p.download.url)}" rel="noopener" data-dl="${esc(p.id)}"><i aria-hidden="true">⬇</i> ${esc(L(p.download.label))}</a>` : '');
+// p.download.files = [{ os, url, info, after }] opens a chooser and downloads the file directly
+const dlBtn = (p, size = 'sm') => (p.download?.files?.length ? `<button class="btn ghost ${size}" type="button" data-choose="${esc(p.id)}" aria-haspopup="dialog"><i aria-hidden="true">⬇</i> ${esc(L(p.download.label))}</button>` : p.download?.url ? `<a class="btn ghost ${size}" href="${esc(p.download.url)}" rel="noopener" data-dl="${esc(p.id)}"><i aria-hidden="true">⬇</i> ${esc(L(p.download.label))}</a>` : '');
 const moreBtn = (p, size = 'sm') => (p.secret ? '' : `<button class="btn ghost ${size}" type="button" data-open="${esc(p.id)}">${t('card.more')}</button>`);
 const shotsHtml = (p) => (p.shots || []).map((s, i) => `<img src="${esc(s)}" alt="" loading="lazy" decoding="async"${i === 0 ? ' class="on"' : ''}>`).join('');
 const byChip = () => `<span class="chip by"><span class="flag">${FLAG}</span>${t('card.by')} Kosay Studio</span>`;
@@ -237,6 +238,21 @@ function renderData() {
 // صفحة اللعبة (تجربة كاملة) + انتقال بستارة الخاتم
 // =========================================================
 const gpage = $('#gpage');
+const OS = {
+  windows: ['Windows', '<path d="M3 5.6 10.6 4.5v7H3zM11.6 4.4 21 3v8.5h-9.4zM3 12.5h7.6v7L3 18.4zM11.6 12.5H21V21l-9.4-1.4z"/>'],
+  android: ['Android', '<path d="M6 9h12v8.2c0 .7-.6 1.3-1.3 1.3H16v2.7a1.2 1.2 0 0 1-2.4 0v-2.7h-3.2v2.7a1.2 1.2 0 0 1-2.4 0v-2.7h-.7c-.7 0-1.3-.6-1.3-1.3zM3.7 9a1.2 1.2 0 0 1 1.2 1.2v5a1.2 1.2 0 0 1-2.4 0v-5A1.2 1.2 0 0 1 3.7 9zm16.6 0a1.2 1.2 0 0 1 1.2 1.2v5a1.2 1.2 0 0 1-2.4 0v-5A1.2 1.2 0 0 1 20.3 9zM6 8a6 6 0 0 1 3-5.1L8 1.3l.8-.5 1 1.7a6.3 6.3 0 0 1 4.4 0l1-1.7.8.5-1 1.6A6 6 0 0 1 18 8zM9.4 5.1a.8.8 0 1 0 0 1.6.8.8 0 0 0 0-1.6zm5.2 0a.8.8 0 1 0 0 1.6.8.8 0 0 0 0-1.6z"/>'],
+};
+const dlg = $('#dlg');
+function openDownload(id) {
+  const p = byId(id); if (!p?.download?.files) return;
+  const mine = /Android/i.test(navigator.userAgent) ? 'android' : /Windows/i.test(navigator.userAgent) ? 'windows' : '';
+  $('#dlgBody').innerHTML = `<h2 id="dlgTitle">${t('dl.title')}</h2>
+    <div class="dl-list">${p.download.files.map((f, i) => `<a class="dl-os${f.os === mine ? ' mine' : ''}" href="${esc(f.url)}" download data-file="${i}"${f.os === mine ? ' autofocus' : ''}><svg viewBox="0 0 24 24" aria-hidden="true">${OS[f.os][1]}</svg><span><b>${OS[f.os][0]}</b><small>${esc(L(f.info))}</small></span>${f.os === mine ? `<em>${t('dl.mine')}</em>` : ''}</a>`).join('')}</div>
+    <p class="dl-after" role="status"></p>`;
+  $$('[data-file]', dlg).forEach((a) => a.addEventListener('click', () => { $('.dl-after', dlg).innerHTML = `<b>${t('dl.started')}</b> ${esc(L(p.download.files[+a.dataset.file].after))}`; }));
+  dlg.showModal();
+}
+dlg.addEventListener('click', (e) => { if (e.target === dlg || e.target.closest('[data-close]')) dlg.close(); });
 let current = null;
 function renderPage(id) {
   const p = byId(id); if (!p) return;
@@ -300,6 +316,7 @@ $('#gShare').addEventListener('click', async () => {
 
 // ---------- النقرات العامة ----------
 document.addEventListener('click', (e) => {
+  const ch = e.target.closest('[data-choose]'); if (ch) { openDownload(ch.dataset.choose); return; }
   const o = e.target.closest('[data-open]');
   if (o) { e.preventDefault(); openProject(o.dataset.open); return; }
   const c = e.target.closest('.card[data-id]:not(.secret)');

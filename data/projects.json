@@ -130,7 +130,33 @@
         "label": {
           "ar": "نزّل اللعبة",
           "en": "Download"
-        }
+        },
+        "files": [
+          {
+            "os": "windows",
+            "url": "https://github.com/kosayboujnah-lang/black-chechia/releases/latest/download/BlackChechia-Windows.zip",
+            "info": {
+              "ar": "Windows 10 و11 · 63 MB",
+              "en": "Windows 10 and 11 · 63 MB"
+            },
+            "after": {
+              "ar": "فكّ الضغط على الملفّ وشغّل BlackChechia.exe. إذا Smart App Control شاعل، يمنعها: العبها في المتصفّح.",
+              "en": "Unzip the file and run BlackChechia.exe. If Smart App Control is on, it blocks the game: play in the browser instead."
+            }
+          },
+          {
+            "os": "android",
+            "url": "https://github.com/kosayboujnah-lang/black-chechia/releases/latest/download/BlackChechia.apk",
+            "info": {
+              "ar": "Android 7 وما فوق · 78 MB",
+              "en": "Android 7 and up · 78 MB"
+            },
+            "after": {
+              "ar": "حلّ ملفّ BlackChechia.apk على هاتفك، واسمح بالتثبيت كي يطلب منّك.",
+              "en": "Open BlackChechia.apk on your phone and allow the install when it asks."
+            }
+          }
+        ]
       },
       "tags": [
         "3D",

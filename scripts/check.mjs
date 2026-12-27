@@ -37,6 +37,11 @@ for (const [i, p] of (PJ?.projects || []).entries()) {
     if (!Array.isArray(p[k].ar) || !Array.isArray(p[k].en) || !p[k].ar.length) fail(`${w}.${k}: لازم قائمة بالعربي والإنجليزي`);
     else if (p[k].ar.length !== p[k].en.length) fail(`${w}.${k}: عدد العناصر موش نفسو في اللغتين`);
   }
+  for (const f of p.download?.files || []) {
+    if (!['windows', 'android'].includes(f.os)) fail(`${w}.download: os لازم windows ولّا android`);
+    if (!/^https:\/\//.test(f.url || '')) fail(`${w}.download: url لازم https`);
+    bi(f.info, w + '.download.info'); bi(f.after, w + '.download.after');
+  }
   for (const sh of p.shots || []) if (!exists(sh)) fail(`${w}: صورة معاينة مش موجودة: ${sh}`);
   if (p.released && (!/^\d{4}-\d{2}-\d{2}$/.test(p.released) || isNaN(new Date(p.released)))) fail(`${w}: released لازم YYYY-MM-DD`);
   if (p.released && p.status !== 'live') fail(`${w}: released برك للمشاريع live`);
