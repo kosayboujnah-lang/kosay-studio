@@ -58,6 +58,7 @@ npm test        # يثبّت البيانات والنصوص والروابط
 | `shots` | صور من داخل اللعبة (عمودية 390×844، ‎.webp) للمعاينة الحيّة والمعرض |
 | `released` | تاريخ الإصدار YYYY-MM-DD (يطلع في «آخر الإصدارات») |
 | `developer` | بالأساس Kosay Studio |
+| `download.files` | ملفّات تنزل مباشرة: `os` (`windows` أو `android`)، `url`، `info` و`after` `{ar, en}`. يفتحو شاشة اختيار |
 
 3. زيد خبر في `data/updates.json` (اختياري)، وإذا المشروع مرحلة جديدة في المسيرة زيدو في `data/journey.json` (`state`: done · now · locked).
 4. `npm test` ← commit ← push. Vercel ينشر وحدو.
